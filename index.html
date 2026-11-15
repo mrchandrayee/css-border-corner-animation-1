@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <title>CSS Border Corner Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark">✦</span> CSS BORDER CORNER ANIMATION</div>
+    <span class="header-tag">5 EFFECTS <i></i> PURE CSS</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">CSS MOTION STUDY / COLLECTION 05</p>
+      <h1>Border Corner <span>Animation</span></h1>
+      <p class="subtitle">Five creative corner treatments for modern buttons and interface cards.</p>
+    </section>
+
+    <section class="effects-grid">
+      <article class="effect-card">
+        <div class="card-heading"><h2>Growing Corner Border</h2><span>HOVER EFFECT</span></div>
+        <div class="preview">
+          <button class="demo-box growing"><span>Hover me</span></button>
+        </div>
+        <div class="code-heading"><span>CSS SNIPPET</span><button class="copy" data-copy="growing">Copy CSS</button></div>
+        <pre><code>.box::before, .box::after {
+  width: 28px;
+  height: 28px;
+  border: 2px solid #00bfff;
+  transition: .45s ease;
+}
+.box:hover::before,
+.box:hover::after {
+  width: 100%;
+  height: 100%;
+}</code></pre>
+      </article>
+
+      <article class="effect-card">
+        <div class="card-heading"><h2>Rotating Gradient Border</h2><span>INFINITE</span></div>
+        <div class="preview">
+          <div class="demo-box rotating"><span>Rotating</span></div>
+        </div>
+        <div class="code-heading"><span>CSS SNIPPET</span><button class="copy" data-copy="rotating">Copy CSS</button></div>
+        <pre><code>.box::before {
+  background: conic-gradient(
+    #22d3ee, #8b5cf6, #22d3ee
+  );
+  animation: spin 3s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}</code></pre>
+      </article>
+
+      <article class="effect-card">
+        <div class="card-heading"><h2>Pulsing Corner Lines</h2><span>INFINITE</span></div>
+        <div class="preview">
+          <div class="demo-box pulsing"><span>Pulse</span></div>
+        </div>
+        <div class="code-heading"><span>CSS SNIPPET</span><button class="copy" data-copy="pulsing">Copy CSS</button></div>
+        <pre><code>@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: .4;
+  }
+}</code></pre>
+      </article>
+
+      <article class="effect-card">
+        <div class="card-heading"><h2>Diagonal Corner Accent</h2><span>INFINITE</span></div>
+        <div class="preview">
+          <div class="demo-box diagonal"><span>Diagonal</span></div>
+        </div>
+        <div class="code-heading"><span>CSS SNIPPET</span><button class="copy" data-copy="diagonal">Copy CSS</button></div>
+        <pre><code>.box::before, .box::after {
+  width: 18px;
+  height: 18px;
+  border-color: #16a34a;
+  transform: rotate(45deg);
+  animation: diagonal 2s ease-in-out infinite;
+}</code></pre>
+      </article>
+
+      <article class="effect-card">
+        <div class="card-heading"><h2>Neon Corner Glow</h2><span>INFINITE</span></div>
+        <div class="preview">
+          <div class="demo-box neon"><span>Neon</span></div>
+        </div>
+        <div class="code-heading"><span>CSS SNIPPET</span><button class="copy" data-copy="neon">Copy CSS</button></div>
+        <pre><code>.box::before, .box::after {
+  filter: drop-shadow(0 0 8px #fff);
+  box-shadow: 0 0 10px #fff;
+  animation: neon 1.6s linear infinite alternate;
+}</code></pre>
+      </article>
+    </section>
+
+    <footer><span class="footer-dot"></span> HOVER THE FIRST EFFECT <b>·</b> WATCH THE OTHERS ANIMATE <b>·</b> HTML / CSS / JS</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
